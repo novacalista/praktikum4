@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Facts</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background-color: rgb(225, 244, 252);
+      margin-top: 150px;
+    }
+
+    h1 {
+      color: black;
+    }
+
+    #box {
+      background-color: rgb(255, 255, 255);
+      width: 350px;
+      padding: 60px;
+      border-radius: 30px;
+      margin: 0 auto; 
+    }
+
+    button {
+      background-color: blue;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: darkblue; 
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>🤪Random Useless Facts</h1>
+  </header>
+
+  <main>
+    <div id="box">
+      <p id="fact">The first oranges weren't orange they were green.</p>
+      <button onclick="getFact()">🔁Get Another Random Fact</button>
+    </div>
+  </main>
+
+  <script>
+    var facts = [
+      "There's a basketball court on the top floor of the U.S. Supreme Court building. It's called the “Highest Court in the Land.”.",
+      "You can't breathe and swallow at the same time.",
+      "Some cats are allergic to humans.",
+      "Frogs can freeze and come back to life.",
+      "The word “swims” reads the same upside down.",
+      "The Twitter bird's name is Larry.",
+      "The human thigh bone is stronger than concrete.",
+      "The average person produces enough saliva to fill two swimming pools in a lifetime.",
+      "The heart of a shrimp is located in its head.",
+    ];
+
+    function getFact() {
+      var random = Math.floor(Math.random() * facts.length);
+      document.getElementById("fact").innerHTML = facts[random];
+    }
+  </script>
+</body>
+</html>
